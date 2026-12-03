@@ -1,0 +1,14 @@
+.description {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.text {
+  font-size: 18px;
+}
